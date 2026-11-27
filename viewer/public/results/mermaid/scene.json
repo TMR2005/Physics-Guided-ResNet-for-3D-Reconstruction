@@ -1,0 +1,332 @@
+{
+  "name": "mermaid",
+  "generated": "2026-11-16T22:07:17",
+  "variants": [
+    {
+      "name": "original",
+      "label": "Original (Raw)",
+      "files": {
+        "dense": "mermaid/original/dense.ply",
+        "sparse": "mermaid/original/sparse.ply",
+        "mesh": "mermaid/original/mesh.ply",
+        "cameras": "mermaid/original/cameras.json"
+      },
+      "metrics": {
+        "images_total": 16,
+        "keypoints_mean": 9053.875,
+        "keypoints_total": 144862,
+        "verified_pairs": 111,
+        "inlier_matches_total": 173364,
+        "inlier_matches_mean": 1561.8378,
+        "registered_images": 16,
+        "registration_rate": 1,
+        "sparse_points": 15404,
+        "mean_track_length": 5.1454,
+        "mean_reproj_error": 1.0844,
+        "observations": 79259,
+        "dense_points_raw": 15404,
+        "dense_points_clean": 15404,
+        "mesh_vertices": 9136,
+        "mesh_triangles": 17957,
+        "t_features": 1.22,
+        "t_matching": 7.67,
+        "t_sfm": 11.14,
+        "t_dense": null,
+        "t_model": 1.2,
+        "t_total": 21.23
+      }
+    },
+    {
+      "name": "enhanced_1",
+      "label": "CLAHE",
+      "files": {
+        "dense": "mermaid/enhanced_1/dense.ply",
+        "sparse": "mermaid/enhanced_1/sparse.ply",
+        "mesh": "mermaid/enhanced_1/mesh.ply",
+        "cameras": "mermaid/enhanced_1/cameras.json"
+      },
+      "metrics": {
+        "images_total": 16,
+        "keypoints_mean": 8845.5,
+        "keypoints_total": 141528,
+        "verified_pairs": 112,
+        "inlier_matches_total": 163438,
+        "inlier_matches_mean": 1459.2679,
+        "registered_images": 16,
+        "registration_rate": 1,
+        "sparse_points": 14440,
+        "mean_track_length": 5.0399,
+        "mean_reproj_error": 1.1808,
+        "observations": 72776,
+        "dense_points_raw": 14440,
+        "dense_points_clean": 14440,
+        "mesh_vertices": 9064,
+        "mesh_triangles": 17767,
+        "t_features": 1.16,
+        "t_matching": 7.23,
+        "t_sfm": 10.89,
+        "t_dense": null,
+        "t_model": 0.74,
+        "t_total": 20.02
+      }
+    },
+    {
+      "name": "enhanced_2",
+      "label": "DCP Physics",
+      "files": {
+        "dense": "mermaid/enhanced_2/dense.ply",
+        "sparse": "mermaid/enhanced_2/sparse.ply",
+        "mesh": "mermaid/enhanced_2/mesh.ply",
+        "cameras": "mermaid/enhanced_2/cameras.json"
+      },
+      "metrics": {
+        "images_total": 16,
+        "keypoints_mean": 10835.3125,
+        "keypoints_total": 173365,
+        "verified_pairs": 107,
+        "inlier_matches_total": 119338,
+        "inlier_matches_mean": 1115.3084,
+        "registered_images": 16,
+        "registration_rate": 1,
+        "sparse_points": 13486,
+        "mean_track_length": 4.7954,
+        "mean_reproj_error": 1.0859,
+        "observations": 64671,
+        "dense_points_raw": 13486,
+        "dense_points_clean": 13486,
+        "mesh_vertices": 8096,
+        "mesh_triangles": 15824,
+        "t_features": 1.2,
+        "t_matching": 10.38,
+        "t_sfm": 11.98,
+        "t_dense": null,
+        "t_model": 0.74,
+        "t_total": 24.3
+      }
+    },
+    {
+      "name": "enhanced_3",
+      "label": "DL Baseline (Model A)",
+      "files": {
+        "dense": "mermaid/enhanced_3/dense.ply",
+        "sparse": "mermaid/enhanced_3/sparse.ply",
+        "mesh": "mermaid/enhanced_3/mesh.ply",
+        "cameras": "mermaid/enhanced_3/cameras.json"
+      },
+      "metrics": {
+        "images_total": 16,
+        "keypoints_mean": 9860.875,
+        "keypoints_total": 157774,
+        "verified_pairs": 111,
+        "inlier_matches_total": 153180,
+        "inlier_matches_mean": 1380,
+        "registered_images": 16,
+        "registration_rate": 1,
+        "sparse_points": 14830,
+        "mean_track_length": 4.9091,
+        "mean_reproj_error": 1.1606,
+        "observations": 72802,
+        "dense_points_raw": 14830,
+        "dense_points_clean": 14830,
+        "mesh_vertices": 9069,
+        "mesh_triangles": 17798,
+        "t_features": 1.21,
+        "t_matching": 8.77,
+        "t_sfm": 11.8,
+        "t_dense": null,
+        "t_model": 0.79,
+        "t_total": 22.57
+      }
+    },
+    {
+      "name": "enhanced_4",
+      "label": "Physics U-Net (Model B)",
+      "files": {
+        "dense": "mermaid/enhanced_4/dense.ply",
+        "sparse": "mermaid/enhanced_4/sparse.ply",
+        "mesh": "mermaid/enhanced_4/mesh.ply",
+        "cameras": "mermaid/enhanced_4/cameras.json"
+      },
+      "metrics": {
+        "images_total": 16,
+        "keypoints_mean": 11089.9375,
+        "keypoints_total": 177439,
+        "verified_pairs": 110,
+        "inlier_matches_total": 160006,
+        "inlier_matches_mean": 1454.6,
+        "registered_images": 16,
+        "registration_rate": 1,
+        "sparse_points": 15882,
+        "mean_track_length": 4.8736,
+        "mean_reproj_error": 1.1462,
+        "observations": 77403,
+        "dense_points_raw": 15882,
+        "dense_points_clean": 15882,
+        "mesh_vertices": 9335,
+        "mesh_triangles": 18349,
+        "t_features": 1.25,
+        "t_matching": 10.98,
+        "t_sfm": 13.46,
+        "t_dense": null,
+        "t_model": 0.82,
+        "t_total": 26.51
+      }
+    },
+    {
+      "name": "enhanced_5",
+      "label": "Full Proposed Model (Model D)",
+      "files": {
+        "dense": "mermaid/enhanced_5/dense.ply",
+        "sparse": "mermaid/enhanced_5/sparse.ply",
+        "mesh": "mermaid/enhanced_5/mesh.ply",
+        "cameras": "mermaid/enhanced_5/cameras.json"
+      },
+      "metrics": {
+        "images_total": 16,
+        "keypoints_mean": 9685.5,
+        "keypoints_total": 154968,
+        "verified_pairs": 110,
+        "inlier_matches_total": 148321,
+        "inlier_matches_mean": 1348.3727,
+        "registered_images": 16,
+        "registration_rate": 1,
+        "sparse_points": 14365,
+        "mean_track_length": 4.9441,
+        "mean_reproj_error": 1.1514,
+        "observations": 71022,
+        "dense_points_raw": 14365,
+        "dense_points_clean": 14365,
+        "mesh_vertices": 8879,
+        "mesh_triangles": 17433,
+        "t_features": 1.19,
+        "t_matching": 8.48,
+        "t_sfm": 11.04,
+        "t_dense": null,
+        "t_model": 0.79,
+        "t_total": 21.5
+      }
+    }
+  ],
+  "comparison": {
+    "images": [
+      "mermaid/comparison/comparison_overview.png",
+      "mermaid/comparison/comparison_relative.png"
+    ],
+    "csv": "mermaid/comparison/metrics.csv"
+  },
+  "metric_defs": [
+    {
+      "key": "images_total",
+      "label": "Images in database",
+      "better": null
+    },
+    {
+      "key": "keypoints_mean",
+      "label": "Mean SIFT keypoints / image",
+      "better": "high"
+    },
+    {
+      "key": "keypoints_total",
+      "label": "Total SIFT keypoints",
+      "better": "high"
+    },
+    {
+      "key": "verified_pairs",
+      "label": "Geometrically verified pairs",
+      "better": "high"
+    },
+    {
+      "key": "inlier_matches_total",
+      "label": "Total inlier matches",
+      "better": "high"
+    },
+    {
+      "key": "inlier_matches_mean",
+      "label": "Mean inlier matches / pair",
+      "better": "high"
+    },
+    {
+      "key": "registered_images",
+      "label": "Registered images",
+      "better": "high"
+    },
+    {
+      "key": "registration_rate",
+      "label": "Registration rate",
+      "better": "high"
+    },
+    {
+      "key": "sparse_points",
+      "label": "Sparse 3D points",
+      "better": "high"
+    },
+    {
+      "key": "mean_track_length",
+      "label": "Mean track length",
+      "better": "high"
+    },
+    {
+      "key": "mean_reproj_error",
+      "label": "Mean reprojection error (px)",
+      "better": "low"
+    },
+    {
+      "key": "observations",
+      "label": "Total observations",
+      "better": "high"
+    },
+    {
+      "key": "dense_points_raw",
+      "label": "Dense points (fused)",
+      "better": "high"
+    },
+    {
+      "key": "dense_points_clean",
+      "label": "Dense points (filtered)",
+      "better": "high"
+    },
+    {
+      "key": "mesh_vertices",
+      "label": "Mesh vertices",
+      "better": null
+    },
+    {
+      "key": "mesh_triangles",
+      "label": "Mesh triangles",
+      "better": null
+    },
+    {
+      "key": "t_features",
+      "label": "Time: feature extraction (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_matching",
+      "label": "Time: matching (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_sfm",
+      "label": "Time: SfM (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_dense",
+      "label": "Time: dense (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_model",
+      "label": "Time: Open3D model (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_total",
+      "label": "Time: total (s)",
+      "better": "low"
+    }
+  ],
+  "source_video": "mermaid/source_video.mp4",
+  "title": "La Sir\u00e8ne Mermaid Underwater Statue (SEANOE)",
+  "description": "Open-access benchmark SR202204_LDM-S. Submerged statue of La Sir\u00e8ne and ancient Roman tiles with multi-view photogrammetry."
+}

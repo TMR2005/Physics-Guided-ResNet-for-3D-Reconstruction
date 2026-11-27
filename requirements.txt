@@ -1,0 +1,17 @@
+# =============================================================================
+# AquaVision 3D (AQ3d) - Core Dependencies
+# =============================================================================
+
+# Deep Learning Framework (supports CUDA, Apple Silicon Metal MPS, & CPU)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Scientific Computing & Computer Vision
+numpy>=1.22.0
+opencv-python>=4.7.0
+pillow>=9.0.0
+scipy>=1.9.0
+tqdm>=4.64.0
+
+# Optional: 3D Mesh & Point Cloud Processing (for advanced offline meshing)
+# open3d>=0.17.0

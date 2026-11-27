@@ -1,0 +1,332 @@
+{
+  "name": "submerged3d_scene_1",
+  "generated": "2026-11-16T22:54:41",
+  "variants": [
+    {
+      "name": "original",
+      "label": "Original (Raw)",
+      "files": {
+        "dense": "submerged3d_scene_1/original/dense.ply",
+        "sparse": "submerged3d_scene_1/original/sparse.ply",
+        "mesh": "submerged3d_scene_1/original/mesh.ply",
+        "cameras": "submerged3d_scene_1/original/cameras.json"
+      },
+      "metrics": {
+        "images_total": 20,
+        "keypoints_mean": 7112.1,
+        "keypoints_total": 142242,
+        "verified_pairs": 132,
+        "inlier_matches_total": 46634,
+        "inlier_matches_mean": 353.2879,
+        "registered_images": 20,
+        "registration_rate": 1,
+        "sparse_points": 7237,
+        "mean_track_length": 3.7902,
+        "mean_reproj_error": 1.0474,
+        "observations": 27430,
+        "dense_points_raw": 7237,
+        "dense_points_clean": 7237,
+        "mesh_vertices": 3305,
+        "mesh_triangles": 6120,
+        "t_features": 1.47,
+        "t_matching": 9.64,
+        "t_sfm": 3.49,
+        "t_dense": null,
+        "t_model": 1.01,
+        "t_total": 15.61
+      }
+    },
+    {
+      "name": "enhanced_1",
+      "label": "CLAHE",
+      "files": {
+        "dense": "submerged3d_scene_1/enhanced_1/dense.ply",
+        "sparse": "submerged3d_scene_1/enhanced_1/sparse.ply",
+        "mesh": "submerged3d_scene_1/enhanced_1/mesh.ply",
+        "cameras": "submerged3d_scene_1/enhanced_1/cameras.json"
+      },
+      "metrics": {
+        "images_total": 20,
+        "keypoints_mean": 9790.9,
+        "keypoints_total": 195818,
+        "verified_pairs": 140,
+        "inlier_matches_total": 56113,
+        "inlier_matches_mean": 400.8071,
+        "registered_images": 20,
+        "registration_rate": 1,
+        "sparse_points": 8686,
+        "mean_track_length": 3.7653,
+        "mean_reproj_error": 1.0588,
+        "observations": 32705,
+        "dense_points_raw": 8686,
+        "dense_points_clean": 8686,
+        "mesh_vertices": 3729,
+        "mesh_triangles": 6910,
+        "t_features": 1.56,
+        "t_matching": 17.03,
+        "t_sfm": 4.03,
+        "t_dense": null,
+        "t_model": 0.63,
+        "t_total": 23.25
+      }
+    },
+    {
+      "name": "enhanced_2",
+      "label": "DCP Physics",
+      "files": {
+        "dense": "submerged3d_scene_1/enhanced_2/dense.ply",
+        "sparse": "submerged3d_scene_1/enhanced_2/sparse.ply",
+        "mesh": "submerged3d_scene_1/enhanced_2/mesh.ply",
+        "cameras": "submerged3d_scene_1/enhanced_2/cameras.json"
+      },
+      "metrics": {
+        "images_total": 20,
+        "keypoints_mean": 8439.15,
+        "keypoints_total": 168783,
+        "verified_pairs": 114,
+        "inlier_matches_total": 34434,
+        "inlier_matches_mean": 302.0526,
+        "registered_images": 20,
+        "registration_rate": 1,
+        "sparse_points": 5503,
+        "mean_track_length": 3.7665,
+        "mean_reproj_error": 0.9628,
+        "observations": 20727,
+        "dense_points_raw": 5503,
+        "dense_points_clean": 5503,
+        "mesh_vertices": 2474,
+        "mesh_triangles": 4524,
+        "t_features": 1.54,
+        "t_matching": 12.91,
+        "t_sfm": 2.18,
+        "t_dense": null,
+        "t_model": 0.6,
+        "t_total": 17.23
+      }
+    },
+    {
+      "name": "enhanced_3",
+      "label": "DL Baseline (Model A)",
+      "files": {
+        "dense": "submerged3d_scene_1/enhanced_3/dense.ply",
+        "sparse": "submerged3d_scene_1/enhanced_3/sparse.ply",
+        "mesh": "submerged3d_scene_1/enhanced_3/mesh.ply",
+        "cameras": "submerged3d_scene_1/enhanced_3/cameras.json"
+      },
+      "metrics": {
+        "images_total": 20,
+        "keypoints_mean": 9549.6,
+        "keypoints_total": 190992,
+        "verified_pairs": 134,
+        "inlier_matches_total": 53484,
+        "inlier_matches_mean": 399.1343,
+        "registered_images": 20,
+        "registration_rate": 1,
+        "sparse_points": 8152,
+        "mean_track_length": 3.8128,
+        "mean_reproj_error": 1.0681,
+        "observations": 31082,
+        "dense_points_raw": 8152,
+        "dense_points_clean": 8152,
+        "mesh_vertices": 3577,
+        "mesh_triangles": 6649,
+        "t_features": 1.63,
+        "t_matching": 16.32,
+        "t_sfm": 3.8,
+        "t_dense": null,
+        "t_model": 0.66,
+        "t_total": 22.41
+      }
+    },
+    {
+      "name": "enhanced_4",
+      "label": "Physics U-Net (Model B)",
+      "files": {
+        "dense": "submerged3d_scene_1/enhanced_4/dense.ply",
+        "sparse": "submerged3d_scene_1/enhanced_4/sparse.ply",
+        "mesh": "submerged3d_scene_1/enhanced_4/mesh.ply",
+        "cameras": "submerged3d_scene_1/enhanced_4/cameras.json"
+      },
+      "metrics": {
+        "images_total": 20,
+        "keypoints_mean": 10418.9,
+        "keypoints_total": 208378,
+        "verified_pairs": 136,
+        "inlier_matches_total": 54743,
+        "inlier_matches_mean": 402.5221,
+        "registered_images": 20,
+        "registration_rate": 1,
+        "sparse_points": 8346,
+        "mean_track_length": 3.798,
+        "mean_reproj_error": 1.0249,
+        "observations": 31698,
+        "dense_points_raw": 8346,
+        "dense_points_clean": 8346,
+        "mesh_vertices": 3460,
+        "mesh_triangles": 6424,
+        "t_features": 1.63,
+        "t_matching": 19.36,
+        "t_sfm": 4.05,
+        "t_dense": null,
+        "t_model": 0.66,
+        "t_total": 25.7
+      }
+    },
+    {
+      "name": "enhanced_5",
+      "label": "Full Proposed Model (Model D)",
+      "files": {
+        "dense": "submerged3d_scene_1/enhanced_5/dense.ply",
+        "sparse": "submerged3d_scene_1/enhanced_5/sparse.ply",
+        "mesh": "submerged3d_scene_1/enhanced_5/mesh.ply",
+        "cameras": "submerged3d_scene_1/enhanced_5/cameras.json"
+      },
+      "metrics": {
+        "images_total": 20,
+        "keypoints_mean": 10884.95,
+        "keypoints_total": 217699,
+        "verified_pairs": 135,
+        "inlier_matches_total": 53868,
+        "inlier_matches_mean": 399.0222,
+        "registered_images": 20,
+        "registration_rate": 1,
+        "sparse_points": 8119,
+        "mean_track_length": 3.8351,
+        "mean_reproj_error": 1.0559,
+        "observations": 31137,
+        "dense_points_raw": 8119,
+        "dense_points_clean": 8119,
+        "mesh_vertices": 3511,
+        "mesh_triangles": 6509,
+        "t_features": 1.63,
+        "t_matching": 21.19,
+        "t_sfm": 4.29,
+        "t_dense": null,
+        "t_model": 0.68,
+        "t_total": 27.79
+      }
+    }
+  ],
+  "comparison": {
+    "images": [
+      "submerged3d_scene_1/comparison/comparison_overview.png",
+      "submerged3d_scene_1/comparison/comparison_relative.png"
+    ],
+    "csv": "submerged3d_scene_1/comparison/metrics.csv"
+  },
+  "metric_defs": [
+    {
+      "key": "images_total",
+      "label": "Images in database",
+      "better": null
+    },
+    {
+      "key": "keypoints_mean",
+      "label": "Mean SIFT keypoints / image",
+      "better": "high"
+    },
+    {
+      "key": "keypoints_total",
+      "label": "Total SIFT keypoints",
+      "better": "high"
+    },
+    {
+      "key": "verified_pairs",
+      "label": "Geometrically verified pairs",
+      "better": "high"
+    },
+    {
+      "key": "inlier_matches_total",
+      "label": "Total inlier matches",
+      "better": "high"
+    },
+    {
+      "key": "inlier_matches_mean",
+      "label": "Mean inlier matches / pair",
+      "better": "high"
+    },
+    {
+      "key": "registered_images",
+      "label": "Registered images",
+      "better": "high"
+    },
+    {
+      "key": "registration_rate",
+      "label": "Registration rate",
+      "better": "high"
+    },
+    {
+      "key": "sparse_points",
+      "label": "Sparse 3D points",
+      "better": "high"
+    },
+    {
+      "key": "mean_track_length",
+      "label": "Mean track length",
+      "better": "high"
+    },
+    {
+      "key": "mean_reproj_error",
+      "label": "Mean reprojection error (px)",
+      "better": "low"
+    },
+    {
+      "key": "observations",
+      "label": "Total observations",
+      "better": "high"
+    },
+    {
+      "key": "dense_points_raw",
+      "label": "Dense points (fused)",
+      "better": "high"
+    },
+    {
+      "key": "dense_points_clean",
+      "label": "Dense points (filtered)",
+      "better": "high"
+    },
+    {
+      "key": "mesh_vertices",
+      "label": "Mesh vertices",
+      "better": null
+    },
+    {
+      "key": "mesh_triangles",
+      "label": "Mesh triangles",
+      "better": null
+    },
+    {
+      "key": "t_features",
+      "label": "Time: feature extraction (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_matching",
+      "label": "Time: matching (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_sfm",
+      "label": "Time: SfM (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_dense",
+      "label": "Time: dense (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_model",
+      "label": "Time: Open3D model (s)",
+      "better": "low"
+    },
+    {
+      "key": "t_total",
+      "label": "Time: total (s)",
+      "better": "low"
+    }
+  ],
+  "title": "Isro Submerged Reef & Structure (Submerged3D)",
+  "description": "Photogrammetric survey of an underwater reef mound and submerged concrete architectural structure. High particulate backscatter and green attenuation.",
+  "source_video": "submerged3d_scene_1/source_video.mp4"
+}

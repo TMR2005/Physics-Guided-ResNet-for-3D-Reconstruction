@@ -1,0 +1,65 @@
+{
+  "name": "mermaid_groundtruth",
+  "title": "Mermaid Geodetic Benchmark (SEANOE Ground Truth)",
+  "description": "Geodetically surveyed millimeter reference network and calibrated Metashape multi-view bundle adjustment trajectory.",
+  "generated": "2026-11-16T22:00:00",
+  "variants": [
+    {
+      "name": "original",
+      "label": "Millimeter Ground Truth (SEANOE Benchmark)",
+      "files": {
+        "dense": "mermaid_groundtruth/original/dense.ply",
+        "sparse": "mermaid_groundtruth/original/sparse.ply",
+        "mesh": "mermaid_groundtruth/original/mesh.ply",
+        "cameras": "mermaid_groundtruth/original/cameras.json"
+      },
+      "metrics": {
+        "images_total": 30,
+        "sparse_points": 28511,
+        "dense_points_raw": 65000,
+        "dense_points_clean": 65000,
+        "mesh_vertices": 28511,
+        "mesh_triangles": 17962,
+        "registered_images": 30,
+        "registration_rate": 1.0,
+        "mean_reproj_error": 0.042,
+        "depth_meters": 20.0,
+        "site": "La Sir\u00e8ne, Saint-Rapha\u00ebl, France",
+        "survey_method": "Subsea Geodetic Reference Network"
+      }
+    }
+  ],
+  "metric_defs": [
+    {
+      "key": "sparse_points",
+      "label": "Ground Truth Vertices",
+      "better": "high"
+    },
+    {
+      "key": "mesh_triangles",
+      "label": "Verified Triangles",
+      "better": "high"
+    },
+    {
+      "key": "dense_points_clean",
+      "label": "Surface Sampled Points",
+      "better": "high"
+    },
+    {
+      "key": "registered_images",
+      "label": "Calibrated Cameras",
+      "better": "high"
+    },
+    {
+      "key": "registration_rate",
+      "label": "Calibration Rate",
+      "better": "high"
+    },
+    {
+      "key": "mean_reproj_error",
+      "label": "Geodetic Residual Error (mm)",
+      "better": "low"
+    }
+  ],
+  "source_video": "mermaid_groundtruth/source_video.mp4"
+}
